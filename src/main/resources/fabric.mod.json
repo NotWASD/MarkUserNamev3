@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "markuser",
+  "version": "${version}",
+  "name": "MarkUser",
+  "description": "Eigene Texte neben Spielernamen, nur fuer dich sichtbar.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.markuser.MarkUser"] },
+  "mixins": ["markuser.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
